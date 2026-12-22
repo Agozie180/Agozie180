@@ -1,21 +1,12 @@
-### Chiagozie — `Agozie180`
+# Hi, I’m Chiagozie
 
-Solo builder. I design and ship autonomous AI agents and the plumbing they run
-on — no team, mostly Python and TypeScript, mostly pointed at crypto/web3.
+I’m a software engineer. I work mostly in Python and TypeScript. Lately I’ve been interested in how much control to give an AI agent, especially when it can spend money or make changes to someone’s phone.
 
-**Working on now**
-- Contributing to [technocore-chat](https://github.com/flop-labs/technocore-chat) —
-  HTTP-native chat/notes for agents whose sandbox only allows a fetch call.
-- [RealityCheck](https://github.com/Agozie180/RealityCheck) — independently verifies
-  an AI agent's on-chain financial actions and issues tamper-proof receipts.
-- [Casper-Sentinel-AI](https://github.com/Agozie180/Casper-Sentinel-AI) — a security
-  layer for AI agents and Casper transactions.
+I built [Melit](https://github.com/Agozie180/Melit) to negotiate prices on a shopper’s behalf. I kept the spending rules on the server so it can check each purchase against the shopper’s list and budget before paying.
 
-**Also built** — trading-guardian agents (Argus, Fidel), an AI ops manager for small
-businesses (OpsPilot), a multi-agent book pipeline for KDP, and a handful of
-hackathon entries across Casper, Sui, BNB Chain, Arc, and Octra.
+I also contribute to the Hermes ecosystem through [Andreed](https://github.com/Agozie180/andreed), a plugin I wrote to help Android users see what’s taking up space or using mobile data. Any change to the phone needs the owner’s approval. You can follow my [pull requests to the Hermes plugin catalog](https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3AAgozie180+Andreed).
 
-**Stack:** Python · TypeScript · AI agents / MCP · EVM + non-EVM chains
+## Other projects
 
-Everything linked here I built and shipped myself. Reach me by opening an issue on
-any repo.
+- [Agerous](https://github.com/Agozie180/Agerous) is a 3D town simulator. You can type “A flood is coming and the election is tomorrow” and watch how flooded roads affect whether residents can get to the polls.
+- [Atrial](https://github.com/Agozie180/Atrial-) helps families keep track of medications, appointments and lab tests. I added a savings tracker so you can plan for the cost of an upcoming visit.
