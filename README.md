@@ -1,12 +1,15 @@
-# Hi, I’m Chiagozie
+# Chiagozie
 
-I’m a software engineer. I work mostly in Python and TypeScript. Lately I’ve been interested in how much control to give an AI agent, especially when it can spend money or make changes to someone’s phone.
+I’m a software engineer working mostly in Python and TypeScript.
 
-I built [Melit](https://github.com/Agozie180/Melit) to negotiate prices on a shopper’s behalf. I kept the spending rules on the server so it can check each purchase against the shopper’s list and budget before paying.
+## Projects
 
-I also contribute to the Hermes ecosystem through [Andreed](https://github.com/Agozie180/andreed), a plugin I wrote to help Android users see what’s taking up space or using mobile data. Any change to the phone needs the owner’s approval. You can follow my [pull requests to the Hermes plugin catalog](https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3AAgozie180+Andreed).
+- **[Melit](https://github.com/Agozie180/Melit)** is a shopping agent I built to negotiate prices. I keep the payment logic on the server, where I can check what the agent agreed to against the shopper’s list and budget.
+- **[Agerous](https://github.com/Agozie180/Agerous)** is a 3D town simulator. You describe an event in plain English, and a language model translates it into instructions for the simulation. You can replay a flood on election day to see which residents can still get to the polls.
+- **[Atrial](https://github.com/Agozie180/Atrial-)** helps families keep track of medication, appointments and lab tests. I added a way to set a savings goal for a visit and see how much you still need to put aside.
 
-## Other projects
+## Hermes
 
-- [Agerous](https://github.com/Agozie180/Agerous) is a 3D town simulator. You can type “A flood is coming and the election is tomorrow” and watch how flooded roads affect whether residents can get to the polls.
-- [Atrial](https://github.com/Agozie180/Atrial-) helps families keep track of medications, appointments and lab tests. I added a savings tracker so you can plan for the cost of an upcoming visit.
+I contribute to the Hermes ecosystem through **[Andreed](https://github.com/Agozie180/andreed)**, an Android plugin I wrote for Hermes Agent. You can ask which apps are using your mobile data or what’s filling up your phone. Andreed uses ADB to check the device and asks for permission before making changes.
+
+[My pull requests to the Hermes plugin catalog](https://github.com/NousResearch/hermes-agent/pulls?q=is%3Apr+author%3AAgozie180+Andreed)
