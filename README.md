@@ -1,5 +1,3 @@
-![I build banner](banner.jpg)
-
 # Chiagozie
 
 I’m a software engineer working mostly in Python and TypeScript.
